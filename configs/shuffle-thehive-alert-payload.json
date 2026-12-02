@@ -1,0 +1,13 @@
+{
+  "title": "Mimikatz Usage detected by rule $exec.rule_id",
+  "description": "Sysmon rule $exec.rule_id triggered. Check the Wazuh dashboard for the full event details.",
+  "type": "internal",
+  "source": "wazuh",
+  "sourceRef": "$exec.rule_id",
+  "severity": 2,
+  "tlp": 2,
+  "pap": 2,
+  "status": "New",
+  "flag": false,
+  "tags": ["T1003", "wazuh"]
+}

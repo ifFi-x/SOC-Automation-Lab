@@ -1,0 +1,17 @@
+<!-- Wazuh Manager ossec.conf Snippets (/var/ossec/etc/ossec.conf) -->
+
+<!-- 1. Enable raw archive logging inside <global> -->
+<global>
+  <jsonout_output>yes</jsonout_output>
+  <alerts_log>yes</alerts_log>
+  <logall>yes</logall>
+  <logall_json>yes</logall_json>
+</global>
+
+<!-- 2. Forward Rule 100002 alerts to Shuffle SOAR Webhook -->
+<integration>
+  <name>shuffle</name>
+  <hook_url>https://shuffler.io/api/v1/hooks/webhook_YOUR_WEBHOOK_ID</hook_url>
+  <rule_id>100002</rule_id>
+  <alert_format>json</alert_format>
+</integration>
