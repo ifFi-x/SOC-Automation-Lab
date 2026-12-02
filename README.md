@@ -52,4 +52,4 @@ An end-to-end Security Operations Center (SOC) home lab engineered to simulate r
 2. **Telemetry & Detection:** Sysmon Event ID 1 captured the process creation and file hashes (`SHA1`, `MD5`, `SHA256`, `IMPHASH`). Wazuh matched custom rule `100002` (`Mimikatz Usage Detected`, Level 10, MITRE `T1003`).
 3. **Automated SOAR Response:** Wazuh forwarded the JSON alert to Shuffle's webhook, which parsed the 64-character SHA256 hash, retrieved the VirusTotal v3 hash report (`HTTP 200`), generated a `New` alert in TheHive (`HTTP 201`), and emailed the SOC team with triage instructions.
 
-![Complete Shuffle SOAR Workflow](./05-Shuffle-SOAR-Integration/images/00-complete-shuffle-workflow.png)
+![Complete Shuffle SOAR Workflow](./05-Shuffle-SOAR-Integration/images/00-shuffle-workflow.png)
