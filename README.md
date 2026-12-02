@@ -6,20 +6,8 @@ An end-to-end Security Operations Center (SOC) home lab engineered to simulate r
 
 ## Architecture & Workflow Pipeline
 
-```
-[Windows 11 Endpoint]
-   │  Sysmon (Olaf Hartong Modular Config) + Wazuh Agent
-   ▼
-[Wazuh SIEM Manager (Proxmox VM)]
-   │  Custom Rule ID 100002 (MITRE ATT&CK T1003 - Credential Dumping)
-   │  JSON Webhook Integration (<integration>)
-   ▼
-[Shuffle SOAR Workflow]
-   ├─► 1. Regex Capture Group ──► Extracts SHA256 File Hash
-   ├─► 2. VirusTotal v3 API   ──► Queries File Reputation Report
-   ├─► 3. TheHive 6.0 API     ──► Creates Severity-2 Alert & Case Queue
-   └─► 4. Shuffle Email App   ──► Dispatches Formatted Alert Notification to SOC Analysts
-```
+![Complete SOAR Workflow](./01-Proxmox-Hypervisor-Setup/images/Project-Architecture-SOC-Lab.jpg)
+
 
 ---
 
